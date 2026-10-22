@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { GlobalAudio, Playlist } from "$lib/audioplayer.svelte";
+  import { GlobalAudio, Playlist } from "#lib/audioplayer.svelte.js";
   import PlaylistViewer from "./PlaylistViewer.svelte";
 
   interface Props {
@@ -223,7 +223,7 @@
 {/if}
 
 <style lang="postcss">
-  @reference "$lib/styles/base.css";
+  @reference "../styles/base.css";
 
   .slider {
     @apply accent-sky-400;

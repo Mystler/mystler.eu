@@ -10,14 +10,14 @@
   onclick={() => {
     menuOpen = false;
   }}
-/>
+></svelte:document>
 
 {#snippet menu()}
-  <a href={resolve("/projects/")}>Projects</a>
-  <a href={resolve("/music/")}>Music</a>
-  <a href={resolve("/photos/")}>Photos</a>
-  <a href={resolve("/words/")}>Words</a>
-  <a href={resolve("/about/")}>About</a>
+  <a href={resolve("projects/")}>Projects</a>
+  <a href={resolve("music/")}>Music</a>
+  <a href={resolve("photos/")}>Photos</a>
+  <a href={resolve("words/")}>Words</a>
+  <a href={resolve("about/")}>About</a>
 {/snippet}
 
 <header class="lg:sticky portrait:sticky top-0 z-50">
@@ -50,7 +50,7 @@
 </header>
 
 <style lang="postcss">
-  @reference "$lib/styles/base.css";
+  @reference "../styles/base.css";
 
   .menu > a {
     @apply block px-4 py-3 hover:bg-zinc-700;

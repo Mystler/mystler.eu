@@ -1,14 +1,14 @@
 <script lang="ts">
   import "@fortawesome/fontawesome-free/css/all.min.css";
-  import "$lib/styles/noto-font.css";
-  import "$lib/styles/garamond-font.css";
-  import "$lib/styles/base.css";
-  import Header from "$lib/components/Header.svelte";
-  import Sidebar from "$lib/components/Sidebar.svelte";
-  import { siteDescription, siteLink, siteTitle } from "$lib/constants";
+  import "#lib/styles/noto-font.css";
+  import "#lib/styles/garamond-font.css";
+  import "#lib/styles/base.css";
+  import Header from "#lib/components/Header.svelte";
+  import Sidebar from "#lib/components/Sidebar.svelte";
+  import { siteDescription, siteLink, siteTitle } from "#lib/constants.js";
   import { page } from "$app/state";
-  import AudioPlayer from "$lib/components/AudioPlayer.svelte";
-  import { GlobalAudio } from "$lib/audioplayer.svelte";
+  import AudioPlayer from "#lib/components/AudioPlayer.svelte";
+  import { GlobalAudio } from "#lib/audioplayer.svelte.js";
   import { slide } from "svelte/transition";
   import { quintOut } from "svelte/easing";
 

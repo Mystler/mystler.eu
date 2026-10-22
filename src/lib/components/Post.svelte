@@ -1,12 +1,12 @@
 <script lang="ts">
   import { resolve } from "$app/paths";
-  import type { PostMD } from "$lib/posts";
+  import type { PostMD } from "#lib/posts.js";
   import Panel from "./Panel.svelte";
 
   interface Props {
     post: PostMD;
     date: string;
-    url?: `/${string}/${string}/${string}/${string}/` | undefined;
+    url?: `${string}/${string}/${string}/${string}/` | undefined;
   }
   let { post, date, url = undefined }: Props = $props();
 

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { GlobalAudio, Playlist } from "$lib/audioplayer.svelte";
+  import { GlobalAudio, Playlist } from "#lib/audioplayer.svelte.js";
   import { setContext } from "svelte";
   interface Props {
     children?: import("svelte").Snippet;
@@ -33,7 +33,7 @@
 </div>
 
 <style lang="postcss">
-  @reference "$lib/styles/base.css";
+  @reference "../styles/base.css";
 
   .audio-card-list {
     display: grid;

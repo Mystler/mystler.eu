@@ -4,9 +4,9 @@ description: I have rewritten my website using Svelte and Tailwind CSS with Type
 ---
 
 <script>
-  import { siteLink } from "$lib/constants";
-  import AudioCard from "$lib/components/AudioCard.svelte";
-  import AudioCardList from "$lib/components/AudioCardList.svelte";
+  import { siteLink } from "#lib/constants.js";
+  import AudioCard from "#lib/components/AudioCard.svelte";
+  import AudioCardList from "#lib/components/AudioCardList.svelte";
 </script>
 
 Heya! It is time for a new blog post because everything is now new and fancy.

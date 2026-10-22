@@ -1,5 +1,5 @@
-import type AudioPlayer from "$lib/components/AudioPlayer.svelte";
-import { browser } from "$app/environment";
+import type AudioPlayer from "#lib/components/AudioPlayer.svelte";
+import { browser } from "$app/env";
 
 export interface PlaylistEntry {
   id: number;

@@ -1,4 +1,4 @@
-import type { PostMD } from "$lib/posts";
+import type { PostMD } from "#lib/posts.js";
 import type { PageLoad } from "./$types";
 
 export const load: PageLoad = async ({ params }) => {

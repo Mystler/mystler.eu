@@ -3,7 +3,7 @@ title: New song and episode
 ---
 
 <script lang="ts">
-  import {siteLink} from "$lib/constants";
+  import {siteLink} from "#lib/constants.js";
 </script>
 
 I've been somewhat busy again and ready to present episode four of Tales of Azeroth.

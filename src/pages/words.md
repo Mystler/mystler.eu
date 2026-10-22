@@ -4,7 +4,7 @@ description: Read up on some texts and stories written by Mystler.
 ---
 
 <script lang="ts">
-  import { siteLink } from "$lib/constants";
+  import { siteLink } from "#lib/constants.js";
 </script>
 
 # Words

@@ -5,7 +5,7 @@
 <div class="md">{@render children?.()}</div>
 
 <style lang="postcss">
-  @reference "$lib/styles/base.css";
+  @reference "../styles/base.css";
 
   .md :global(ul) {
     @apply pl-6 list-disc mb-4 last:mb-0;

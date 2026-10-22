@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { siteLink } from "$lib/constants";
+  import { siteLink } from "#lib/constants.js";
   import { quintOut } from "svelte/easing";
   import { fade } from "svelte/transition";
   let lang = $state("en");

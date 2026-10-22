@@ -1,6 +1,6 @@
 <script lang="ts">
-  import PageNavigation from "$lib/components/PageNavigation.svelte";
-  import Post from "$lib/components/Post.svelte";
+  import PageNavigation from "#lib/components/PageNavigation.svelte";
+  import Post from "#lib/components/Post.svelte";
   import type { PageData } from "./$types";
 
   interface Props {

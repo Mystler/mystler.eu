@@ -1,5 +1,5 @@
-import { browser } from "$app/environment";
-import { fetchPosts } from "$lib/posts";
+import { browser } from "$app/env";
+import { fetchPosts } from "#lib/posts.js";
 import type { PageLoad } from "./$types";
 
 const titleImages = [

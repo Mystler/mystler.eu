@@ -1,5 +1,5 @@
-import { fetchPosts } from "$lib/posts";
-import { siteLink, siteTitle, siteDescription } from "$lib/constants";
+import { fetchPosts } from "#lib/posts.js";
+import { siteLink, siteTitle, siteDescription } from "#lib/constants.js";
 import type { RequestHandler } from "./$types";
 
 export const prerender = true;

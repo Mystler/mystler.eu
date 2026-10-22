@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Playlist, type PlaylistEntry } from "$lib/audioplayer.svelte";
+  import { Playlist, type PlaylistEntry } from "#lib/audioplayer.svelte.js";
   import { untrack } from "svelte";
   import { flip } from "svelte/animate";
 

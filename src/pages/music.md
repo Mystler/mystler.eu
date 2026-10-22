@@ -4,9 +4,9 @@ description: Check out music composed and produced by Mystler.
 ---
 
 <script>
-  import { siteLink } from "$lib/constants";
-  import AudioCard from "$lib/components/AudioCard.svelte";
-  import AudioCardList from "$lib/components/AudioCardList.svelte";
+  import { siteLink } from "#lib/constants.js";
+  import AudioCard from "#lib/components/AudioCard.svelte";
+  import AudioCardList from "#lib/components/AudioCardList.svelte";
 </script>
 
 # Music

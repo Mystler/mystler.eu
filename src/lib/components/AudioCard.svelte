@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { GlobalAudio, type Playlist } from "$lib/audioplayer.svelte";
+  import { GlobalAudio, type Playlist } from "#lib/audioplayer.svelte.js";
   import { getContext, onMount } from "svelte";
 
   interface Props {
@@ -51,7 +51,7 @@
 </div>
 
 <style lang="postcss">
-  @reference "$lib/styles/base.css";
+  @reference "../styles/base.css";
 
   .audio-card {
     @apply p-4 rounded-xl bg-zinc-900 hover:bg-zinc-700 text-sky-400 hover:text-white text-center;
