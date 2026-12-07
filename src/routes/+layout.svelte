@@ -11,6 +11,7 @@
   import { GlobalAudio } from "#lib/audioplayer.svelte.js";
   import { slide } from "svelte/transition";
   import { quintOut } from "svelte/easing";
+  import { onNavigate } from "$app/navigation";
 
   let { children } = $props();
 
@@ -23,6 +24,18 @@
       e.preventDefault();
     }
   }
+
+  onNavigate((navigation) => {
+    if (navigation.shallow) return;
+    if (!document.startViewTransition) return;
+
+    return new Promise((resolve) => {
+      document.startViewTransition(async () => {
+        resolve();
+        await navigation.complete;
+      });
+    });
+  });
 
   // Title image preloading for a smooth animation
   let titlePreload = $derived.by(() => {
