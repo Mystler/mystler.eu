@@ -39,7 +39,7 @@ Nevertheless, sometimes I also write posts that are a little more extensive and 
 
 ### Seraphim: The Ufumuk Invasion
 
-In addition to my science fiction soundtrack album (which you can find available on the [Music](/music) page) there is a free digital booklet outlining the story behind the music. You can get it <a href="{ siteLink }/dl/SeraphimBooklet.pdf">here</a>.
+In addition to my science fiction soundtrack album (which you can find available on the [Music](/music) page) there is a free digital booklet outlining the story behind the music. You can get it <a href="{siteLink}/dl/SeraphimBooklet.pdf">here</a>.
 
 ### Prismatic Imperium
 
@@ -55,7 +55,7 @@ These are some fan fiction short stories set in the Warcraft universe. It was an
   <tbody>
     <tr>
       <th class="text-center">
-        #
+        \#
       </th>
       <th class="text-center">
         Title
@@ -76,9 +76,9 @@ These are some fan fiction short stories set in the Warcraft universe. It was an
         May 4, 2016
       </td>
       <td>
-        <a href="{ siteLink }/dl/TheVeovisLegacy.pdf">PDF</a><br>
-        <a href="{ siteLink }/dl/TheVeovisLegacy.mobi">MOBI</a><br>
-        <a href="{ siteLink }/dl/TheVeovisLegacy.epub">EPUB</a>
+        <a href="{siteLink}/dl/TheVeovisLegacy.pdf">PDF</a><br>
+        <a href="{siteLink}/dl/TheVeovisLegacy.mobi">MOBI</a><br>
+        <a href="{siteLink}/dl/TheVeovisLegacy.epub">EPUB</a>
       </td>
     </tr>
     <tr>
@@ -90,9 +90,9 @@ These are some fan fiction short stories set in the Warcraft universe. It was an
         May 26, 2016
       </td>
       <td>
-        <a href="{ siteLink }/dl/TheEversongBladesPartOne.pdf">PDF</a><br>
-        <a href="{ siteLink }/dl/TheEversongBladesPartOne.mobi">MOBI</a><br>
-        <a href="{ siteLink }/dl/TheEversongBladesPartOne.epub">EPUB</a>
+        <a href="{siteLink}/dl/TheEversongBladesPartOne.pdf">PDF</a><br>
+        <a href="{siteLink}/dl/TheEversongBladesPartOne.mobi">MOBI</a><br>
+        <a href="{siteLink}/dl/TheEversongBladesPartOne.epub">EPUB</a>
       </td>
     </tr>
     <tr>
@@ -104,9 +104,9 @@ These are some fan fiction short stories set in the Warcraft universe. It was an
         August 9, 2016
       </td>
       <td>
-        <a href="{ siteLink }/dl/TheEversongBladesPartTwo.pdf">PDF</a><br>
-        <a href="{ siteLink }/dl/TheEversongBladesPartTwo.mobi">MOBI</a><br>
-        <a href="{ siteLink }/dl/TheEversongBladesPartTwo.epub">EPUB</a>
+        <a href="{siteLink}/dl/TheEversongBladesPartTwo.pdf">PDF</a><br>
+        <a href="{siteLink}/dl/TheEversongBladesPartTwo.mobi">MOBI</a><br>
+        <a href="{siteLink}/dl/TheEversongBladesPartTwo.epub">EPUB</a>
       </td>
     </tr>
     <tr>
@@ -118,9 +118,9 @@ These are some fan fiction short stories set in the Warcraft universe. It was an
         November 15, 2016
       </td>
       <td>
-        <a href="{ siteLink }/dl/TheSecretsOfPower.pdf">PDF</a><br>
-        <a href="{ siteLink }/dl/TheSecretsOfPower.mobi">MOBI</a><br>
-        <a href="{ siteLink }/dl/TheSecretsOfPower.epub">EPUB</a>
+        <a href="{siteLink}/dl/TheSecretsOfPower.pdf">PDF</a><br>
+        <a href="{siteLink}/dl/TheSecretsOfPower.mobi">MOBI</a><br>
+        <a href="{siteLink}/dl/TheSecretsOfPower.epub">EPUB</a>
       </td>
     </tr>
     <tr>
@@ -132,9 +132,9 @@ These are some fan fiction short stories set in the Warcraft universe. It was an
         December 30, 2016
       </td>
       <td>
-        <a href="{ siteLink }/dl/WinterVeilSpecial2016.pdf">PDF</a><br>
-        <a href="{ siteLink }/dl/WinterVeilSpecial2016.mobi">MOBI</a><br>
-        <a href="{ siteLink }/dl/WinterVeilSpecial2016.epub">EPUB</a>
+        <a href="{siteLink}/dl/WinterVeilSpecial2016.pdf">PDF</a><br>
+        <a href="{siteLink}/dl/WinterVeilSpecial2016.mobi">MOBI</a><br>
+        <a href="{siteLink}/dl/WinterVeilSpecial2016.epub">EPUB</a>
       </td>
     </tr>
     <tr>
@@ -146,9 +146,9 @@ These are some fan fiction short stories set in the Warcraft universe. It was an
         December 9, 2017
       </td>
       <td>
-        <a href="{ siteLink }/dl/TheMeaningOfPower.pdf">PDF</a><br>
-        <a href="{ siteLink }/dl/TheMeaningOfPower.mobi">MOBI</a><br>
-        <a href="{ siteLink }/dl/TheMeaningOfPower.epub">EPUB</a>
+        <a href="{siteLink}/dl/TheMeaningOfPower.pdf">PDF</a><br>
+        <a href="{siteLink}/dl/TheMeaningOfPower.mobi">MOBI</a><br>
+        <a href="{siteLink}/dl/TheMeaningOfPower.epub">EPUB</a>
       </td>
     </tr>
     <tr>
@@ -160,9 +160,9 @@ These are some fan fiction short stories set in the Warcraft universe. It was an
         December 16, 2017
       </td>
       <td>
-        <a href="{ siteLink }/dl/Medusa.pdf">PDF</a><br>
-        <a href="{ siteLink }/dl/Medusa.mobi">MOBI</a><br>
-        <a href="{ siteLink }/dl/Medusa.epub">EPUB</a>
+        <a href="{siteLink}/dl/Medusa.pdf">PDF</a><br>
+        <a href="{siteLink}/dl/Medusa.mobi">MOBI</a><br>
+        <a href="{siteLink}/dl/Medusa.epub">EPUB</a>
       </td>
     </tr>
   </tbody>

@@ -7,5 +7,14 @@ At the moment, I am adding more and more photos from this year's 14 days on Made
 **Update November 1st:** The album is now complete. Out of almost 600 photos I took on Madeira 163 made it into my Flickr album.
 
 <div class="flickr">
-    <iframe src="https://www.flickr.com/photos/mystler/sets/72157656070475343/player" title="Flickr" frameborder="0" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>
+  <iframe
+    src="https://www.flickr.com/photos/mystler/sets/72157656070475343/player"
+    title="Flickr"
+    frameborder="0"
+    allowfullscreen
+    webkitallowfullscreen
+    mozallowfullscreen
+    oallowfullscreen
+    msallowfullscreen
+  ></iframe>
 </div>

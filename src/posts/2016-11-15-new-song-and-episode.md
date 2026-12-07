@@ -3,7 +3,7 @@ title: New song and episode
 ---
 
 <script lang="ts">
-  import {siteLink} from "#lib/constants.js";
+  import { siteLink } from "#lib/constants.js";
 </script>
 
 I've been somewhat busy again and ready to present episode four of Tales of Azeroth.
@@ -44,5 +44,10 @@ I've been somewhat busy again and ready to present episode four of Tales of Azer
 Also, I uploaded a song I finished some time ago to YouTube and SoundCloud.
 
 <p class="youtube">
-    <iframe src="https://www.youtube.com/embed/3S3IvAl3MbI" title="YouTube" frameborder="0" allowfullscreen></iframe>
+  <iframe
+    src="https://www.youtube.com/embed/3S3IvAl3MbI"
+    title="YouTube"
+    frameborder="0"
+    allowfullscreen
+  ></iframe>
 </p>

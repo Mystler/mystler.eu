@@ -2,7 +2,9 @@
 title: New Album - Seraphim
 ---
 
-<script>import {siteLink} from "#lib/constants.js";</script>
+<script>
+  import { siteLink } from "#lib/constants.js";
+</script>
 
 Today marks the release of my new full album **Seraphim: The Ufumuk Invasion**. It is my first concept album and a soundtrack to an original science fiction universe. This time, it is not just the music but I also created a digital companion booklet that outlines the story behind it. The amazing <a href="http://grey-skies.net/" target="_blank" rel="noopener">Keith "Tweek" Lord</a> even contributed some special artworks for it. I hope you enjoy it!
 
@@ -10,7 +12,7 @@ Today marks the release of my new full album **Seraphim: The Ufumuk Invasion**. 
   <tbody>
     <tr>
       <td>
-        <img src="/img/Seraphim.jpg" alt="Seraphim Album"/>
+        <img src="/img/Seraphim.jpg" alt="Seraphim Album" />
       </td>
       <td>
         <a href="{siteLink}/music/SeraphimAlbum.zip">Download (ZIP)</a><br>

@@ -68,9 +68,9 @@
   <div class="p-4 bg-zinc-700 rounded-xl border-2 border-zinc-800 text-zinc-200 min-w-80">
     <div class="flex justify-between gap-4 items-start">
       <h1>Queue</h1>
-      <button type="button" aria-label="Close" onclick={() => close()}
-        ><i class="fa fa-xmark text-2xl"></i></button
-      >
+      <button type="button" aria-label="Close" onclick={() => close()}>
+        <i class="fa fa-xmark text-2xl"></i>
+      </button>
     </div>
     {#if playlist.length() > 0}
       <div class="flex justify-between items-center mb-2">
@@ -80,8 +80,10 @@
           class="p-2 rounded-lg bg-zinc-800 hover:text-white hover:bg-zinc-600"
           onclick={() => {
             playlist.clear();
-          }}><i class="fa fa-trash-can"></i> Clear All</button
+          }}
         >
+          <i class="fa fa-trash-can"></i> Clear All
+        </button>
       </div>
     {/if}
     <!-- Cloned item that follows the cursor when dragging the playlist entry -->
@@ -130,8 +132,10 @@
         title="Up"
         aria-label="Up"
         class={[index === 0 && "pointer-events-none text-zinc-500"]}
-        onclick={() => playlist.moveUp(index)}><i class="fa fa-chevron-up"></i></button
+        onclick={() => playlist.moveUp(index)}
       >
+        <i class="fa fa-chevron-up"></i>
+      </button>
       <button
         type="button"
         aria-label="Drag to Move"
@@ -145,15 +149,19 @@
           anchorY = e.clientY;
           dragCloneY = dragBoundsRef.top;
           document.documentElement.style.cursor = "grabbing";
-        }}><i class="fa fa-grip-lines"></i></button
+        }}
       >
+        <i class="fa fa-grip-lines"></i>
+      </button>
       <button
         type="button"
         title="Down"
         aria-label="Down"
         class={[index >= playlist.length() - 1 && "pointer-events-none text-zinc-500"]}
-        onclick={() => playlist.moveDown(index)}><i class="fa fa-chevron-down"></i></button
+        onclick={() => playlist.moveDown(index)}
       >
+        <i class="fa fa-chevron-down"></i>
+      </button>
     </div>
     <span>{index + 1}</span>
     {#if onPlayNow}
@@ -166,8 +174,10 @@
           playlist.remove(index);
           onPlayNow(item);
           close();
-        }}><i class="fa fa-play"></i></button
+        }}
       >
+        <i class="fa fa-play"></i>
+      </button>
     {/if}
     <span class="grow truncate">{item.title}</span>
     <button
@@ -175,7 +185,9 @@
       title="Remove"
       aria-label="Remove"
       class="hover:text-white"
-      onclick={() => playlist.remove(index)}><i class="fa fa-trash-can"></i></button
+      onclick={() => playlist.remove(index)}
     >
+      <i class="fa fa-trash-can"></i>
+    </button>
   </div>
 {/snippet}

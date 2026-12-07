@@ -46,8 +46,10 @@
         button.classList.remove("animate-ping");
         button.disabled = false;
       }, 800);
-    }}><i class="fa fa-plus text-lg"></i></button
+    }}
   >
+    <i class="fa fa-plus text-lg"></i>
+  </button>
 </div>
 
 <style lang="postcss">

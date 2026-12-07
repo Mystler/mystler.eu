@@ -25,8 +25,10 @@
       button.classList.remove("animate-ping");
       button.disabled = false;
     }, 800);
-  }}><i class="fa fa-plus text-lg"></i> Add all to queue</button
+  }}
 >
+  <i class="fa fa-plus text-lg"></i> Add all to queue
+</button>
 
 <div class="audio-card-list">
   {@render children?.()}

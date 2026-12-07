@@ -3,7 +3,7 @@ title: Winter Veil Special
 ---
 
 <script lang="ts">
-  import {siteLink} from "#lib/constants.js";
+  import { siteLink } from "#lib/constants.js";
 </script>
 
 Here is a small, special Winter Veil spin-off episode for Tales of Azeroth. Originally, I intended to release this

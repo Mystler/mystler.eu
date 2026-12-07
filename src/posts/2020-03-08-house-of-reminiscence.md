@@ -6,7 +6,12 @@ description: Read more about the music I composed for the Myst Online fan age ca
 Time for me to talk about a new musical track I made. This track I want to talk about is one I am very proud to finally show the world now. It is called "House of Reminiscence" and is a musical score I composed last year for my friend Doobes' fan-made world "Veelay Tsahvahn" for Myst Online URU Live. Veelay is a memorial age (worlds are called ages in the game universe) dedicated to all the people in the community that died over the years. The age pays a tribute to them and tells some of their stories. Yesterday marked the release of that world to the public. You can visit and explore it on <a href="https://www.guildofwriters.org/gehn/" target="_blank" rel="noopener">Gehn Shard</a>.
 
 <p class="youtube">
-    <iframe src="https://www.youtube.com/embed/jgAve01-hVY" title="YouTube" frameborder="0" allowfullscreen></iframe>
+  <iframe
+    src="https://www.youtube.com/embed/jgAve01-hVY"
+    title="YouTube"
+    frameborder="0"
+    allowfullscreen
+  ></iframe>
 </p>
 
 Naturally, when Doobes asked me if I would like to write music for it, I accepted. The concepts sounded great and he gave me a WIP copy of the age to visit it for inspiration. And inspire me it did! Even that earlier version of it impressed me and gave me some musical ideas as I walked through it. I took in the atmosphere and spirit for a while, then fired up my little home studio and got to work. The challenging part about it was to find a compromise in sating my needs for having some memorizable tune and a bit of an "epic character" but at the same time making sure it won't annoy a player being in the age for a while. I had to make it long and build slowly because nobody wants to hear something like a two-minute theme on repeat in such a place. Besides, the music should do justice to all the people we want to remember without being too distracting from the experience, let alone annoying.
@@ -34,5 +39,10 @@ I am happy I got this chance and took it, but what makes me happy the most is th
 Before ending the post, I want to add that I also uploaded some music I made for the Prismatic Imperium, an Elite: Dangerous player group, in a playlist. The piano sheet for my arrangement of Kaydeen's theme has been added to the music page on my site here as well.
 
 <p class="youtube">
-    <iframe src="https://www.youtube.com/embed/videoseries?list=PLUjqzDMwxiRb2jO1xx24WSVg06lnFfnZx" title="YouTube" frameborder="0" allowfullscreen></iframe>
+  <iframe
+    src="https://www.youtube.com/embed/videoseries?list=PLUjqzDMwxiRb2jO1xx24WSVg06lnFfnZx"
+    title="YouTube"
+    frameborder="0"
+    allowfullscreen
+  ></iframe>
 </p>

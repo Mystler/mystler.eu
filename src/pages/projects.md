@@ -109,7 +109,12 @@ In a later project, we experimented with multiple ways to visualize mines. For t
 as the framework to create a demonstration. We also made a video introducing that demo.
 
 <p class="youtube">
-  <iframe src="https://www.youtube.com/embed/4B3n9Ga1GcA" title="YouTube" frameborder="0" allowfullscreen></iframe>
+  <iframe
+    src="https://www.youtube.com/embed/4B3n9Ga1GcA"
+    title="YouTube"
+    frameborder="0"
+    allowfullscreen
+  ></iframe>
 </p>
 
 As part of a Robotics project, I worked on another concept based on the Unreal Engine. We integrated a robot with a mounted

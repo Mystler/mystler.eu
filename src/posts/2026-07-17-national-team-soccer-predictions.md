@@ -17,7 +17,7 @@ Fast forward into this year with the World Cup 2026, I stopped using Microsoft O
 
 And thus, being a thorough enjoyer of the Svelte framework, I decided to rewrite the entire thing into a web app.
 
-I am happy to share my national team prediction site at https://www.mystler.eu/xg/.
+I am happy to share my national team prediction site at [https://www.mystler.eu/xg/](https://www.mystler.eu/xg/).
 
 ![Mystler's ELO Ratings](/img/soccerpredictions02.webp)
 

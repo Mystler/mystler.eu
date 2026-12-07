@@ -16,10 +16,26 @@ Okay, okay, the general structure of my website is the same and all old blogpost
 What new toys? While you're invited to browse the pages on the new website, I can share a few songs that I have added to the [Music](/music) page since my last post. And to do that I can use some new features I wrote for this site! You can click on the song cards below and listen to them while you continue browsing around! Neat, huh?
 
 <AudioCardList>
-  <AudioCard src="{siteLink}/music/TheEagleScreamsNoMore.ogg" title="Inches of Mercury - The Eagle Screams No More" genre="Metal" />
-  <AudioCard src="{siteLink}/music/WhenIDrink.ogg" title="When I Drink (AC Odyssey Tribute Song)" genre="Alternative Rock" />
-  <AudioCard src="{siteLink}/music/TheQueensConservatory.ogg" title="The Queen's Conservatory (Night Fae Piano Tribute)" genre="Piano" />
-  <AudioCard src="{siteLink}/music/GlimmerfallCaverns.ogg" title="Glimmerfall Caverns" genre="Piano" />
+  <AudioCard
+    src="{siteLink}/music/TheEagleScreamsNoMore.ogg"
+    title="Inches of Mercury - The Eagle Screams No More"
+    genre="Metal"
+  />
+  <AudioCard
+    src="{siteLink}/music/WhenIDrink.ogg"
+    title="When I Drink (AC Odyssey Tribute Song)"
+    genre="Alternative Rock"
+  />
+  <AudioCard
+    src="{siteLink}/music/TheQueensConservatory.ogg"
+    title="The Queen's Conservatory (Night Fae Piano Tribute)"
+    genre="Piano"
+  />
+  <AudioCard
+    src="{siteLink}/music/GlimmerfallCaverns.ogg"
+    title="Glimmerfall Caverns"
+    genre="Piano"
+  />
 </AudioCardList>
 
 **Inches of Mercury** is a new project I started, which represents a fictional metal band in the Elite Dangerous universe. The name is based on an inside joke with a friend. We were talking about air pressure and noticed that the US use inches of mercury as the unit for that. I made the comment that it sounds more like a metal band than a unit for atmospheric pressure, which then planted the idea into my head of actually making this a thing. As such, I started working on a first track. Time will tell whether there will be more or not... 😉

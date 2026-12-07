@@ -20,20 +20,26 @@
     type="button"
     onclick={() => {
       lang = "en";
-    }}><img src="/img/en.png" alt="EN" /></button
+    }}
   >
+    <img src="/img/en.png" alt="EN" />
+  </button>
   <button
     type="button"
     onclick={() => {
       lang = "de";
-    }}><img src="/img/de.png" alt="DE" /></button
+    }}
   >
+    <img src="/img/de.png" alt="DE" />
+  </button>
   <button
     type="button"
     onclick={() => {
       lang = "fr";
-    }}><img src="/img/fr.png" alt="FR" /></button
+    }}
   >
+    <img src="/img/fr.png" alt="FR" />
+  </button>
 </div>
 
 {#if lang === "en"}
@@ -54,9 +60,9 @@
     <h3>Download</h3>
     <p>
       <b>Version 1.1.2 (2014-02-06)</b><br />
-      <a href="https://github.com/Mystler/Musec/releases/download/v1.1.2/Musec.exe"
-        >Windows (Installer)</a
-      ><br />
+      <a href="https://github.com/Mystler/Musec/releases/download/v1.1.2/Musec.exe">
+        Windows (Installer)
+      </a><br />
       <a href="https://github.com/Mystler/Musec" target="_blank" rel="noopener">Source</a>
     </p>
     <h3>FAQ</h3>
@@ -92,16 +98,16 @@
       und Französisch.
     </p>
     <h2>
-      <a href="{siteLink}/musec/score" target="_blank" rel="external noopener"
-        >Punktetafel ansehen</a
-      >
+      <a href="{siteLink}/musec/score" target="_blank" rel="external noopener">
+        Punktetafel ansehen
+      </a>
     </h2>
     <h3>Download</h3>
     <p>
       <b>Version 1.1.2 (06.02.2014)</b><br />
-      <a href="https://github.com/Mystler/Musec/releases/download/v1.1.2/Musec.exe"
-        >Windows (Installer)</a
-      ><br />
+      <a href="https://github.com/Mystler/Musec/releases/download/v1.1.2/Musec.exe">
+        Windows (Installer)
+      </a><br />
       <a href="https://github.com/Mystler/Musec" target="_blank" rel="noopener">Quellcode</a>
     </p>
     <h3>FAQ</h3>
@@ -141,9 +147,9 @@
     <h3>Download</h3>
     <p>
       <b>Version 1.1.2 (06.02.2014)</b><br />
-      <a href="https://github.com/Mystler/Musec/releases/download/v1.1.2/Musec.exe"
-        >Windows (Installer)</a
-      ><br />
+      <a href="https://github.com/Mystler/Musec/releases/download/v1.1.2/Musec.exe">
+        Windows (Installer)
+      </a><br />
       <a href="https://github.com/Mystler/Musec" target="_blank" rel="noopener">Source</a>
     </p>
     <h3>FAQ</h3>

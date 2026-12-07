@@ -3,7 +3,7 @@ title: The Eversong Blades (Part II)
 ---
 
 <script lang="ts">
-  import {siteLink} from "#lib/constants.js";
+  import { siteLink } from "#lib/constants.js";
 </script>
 
 Here we go with the next episode. This one is a relatively long story with 16 pages. I did not want to split it up when I realized it grew longer than I had thought. Anyway, you can probably expect the next episodes to be shorter again.

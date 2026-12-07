@@ -9,4 +9,8 @@ After almost 10 years, the Powerplay game mode in Elite Dangerous is about to be
 
 The target audience for this is mainly people that are involved in the Elite Dangerous community. However, anyone is free to check out my massive post that goes through a variety of statistics with some explanations and commentary.
 
-<a href="https://docs.google.com/document/d/e/2PACX-1vSz88_EZ7TojySPykB_xdvstmRUlbBLAwPnxJSWqOVL9GawiFnnLGVJW4GiiDajxHSjD3tDeR0XCRy8/pub" target="_blank" rel="noopener">Click Here</a>
+<a
+  href="https://docs.google.com/document/d/e/2PACX-1vSz88_EZ7TojySPykB_xdvstmRUlbBLAwPnxJSWqOVL9GawiFnnLGVJW4GiiDajxHSjD3tDeR0XCRy8/pub"
+  target="_blank"
+  rel="noopener"
+>Click Here</a>
