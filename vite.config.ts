@@ -3,26 +3,19 @@ import { defineConfig } from "vite";
 import tailwindcss from "@tailwindcss/vite";
 import adapter from "@sveltejs/adapter-static";
 import { mdsvex } from "mdsvex";
-import gfm from "remark-gfm";
-import { fileURLToPath } from "url";
-import { join, dirname } from "path";
-
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
-const mdLayout = join(__dirname, "./src/lib/components/MarkdownContent.svelte");
+import { external_links } from "@mdsvex/plugin-external-links";
 
 export default defineConfig({
   plugins: [
     tailwindcss(),
+    mdsvex({
+      extensions: [".md"],
+      templates: {
+        default: "#lib/components/MarkdownContent.svelte",
+      },
+      plugins: [external_links({ target: "_blank", new_tab_label: "opens in a new tab" })],
+    }),
     sveltekit({
-      preprocess: [
-        mdsvex({
-          extensions: [".md"],
-          remarkPlugins: [gfm],
-          layout: mdLayout,
-        }),
-      ],
-      extensions: [".svelte", ".md"],
       adapter: adapter(),
     }),
   ],

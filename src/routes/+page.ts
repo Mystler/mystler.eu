@@ -14,6 +14,6 @@ const titleImages = [
 export const load: PageLoad = async () => {
   return {
     page: await fetchPosts(0),
-    titleImage: browser && titleImages[Math.floor(Math.random() * titleImages.length)],
+    titleImage: browser ? titleImages[Math.floor(Math.random() * titleImages.length)] : undefined,
   };
 };
